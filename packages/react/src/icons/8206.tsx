@@ -5,7 +5,7 @@ export const babs8206: BabsIconDefinition = {
   id: "8206",
   viewBox: "0 0 100 100",
   canonicalLang: "de",
-  labels: { de: "Bach ausgetrocknet", fr: "Catastrophe aérienne", it: "Catastrofe aerea" },
+  labels: { de: "Flugzeugabsturz", fr: "Catastrophe aérienne", it: "Catastrofe aerea" },
   recolorable: false,
   displaySize: 32,
   graphics: {

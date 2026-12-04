@@ -1,6 +1,6 @@
 # BABS Icon Reference
 
-263 civil-protection icons across 9 categories.
+262 civil-protection icons across 9 categories.
 Labels in German (DE), French (FR) and Italian (IT).
 For divergent icons (different graphic per language) all three variants are shown side by side.
 
@@ -384,7 +384,7 @@ _Technisch bedingte Lagen / Evénements techniques / Eventi tecnici_
 | <img src="../packages/svg/svg/8203.svg" alt="Stau" width="48" height="48">                            | `8203` | `babsStau`                           | Stau                            | Embouteillage                              | Colonna                                     |         |        |
 | <img src="../packages/svg/svg/8204.svg" alt="Autounfall" width="48" height="48">                      | `8204` | `babsAutounfall`                     | Autounfall                      | Accident-auto                              | Incidente-della-circolazione                |         |        |
 | <img src="../packages/svg/svg/8205.svg" alt="Eisenbahnunglueck" width="48" height="48">               | `8205` | `babsEisenbahnunglueck`              | Eisenbahnunglueck               | Accident-ferroviaire                       | Incidente-ferroviario                       |         |        |
-| <img src="../packages/svg/svg/8206.svg" alt="Bach ausgetrocknet" width="48" height="48">              | `8206` | `babsBachAusgetrocknet`              | Bach ausgetrocknet              | Catastrophe aérienne                       | Catastrofe aerea                            |         |        |
+| <img src="../packages/svg/svg/8206.svg" alt="Flugzeugabsturz" width="48" height="48">                 | `8206` | `babsFlugzeugabsturz`                | Flugzeugabsturz                 | Catastrophe aérienne                       | Catastrofe aerea                            |         |        |
 | <img src="../packages/svg/svg/8207.svg" alt="Energieausfall" width="48" height="48">                  | `8207` | `babsEnergieausfall`                 | Energieausfall                  | Panne énergétique                          | Interruzione dell'energia elettrica         |         |        |
 | <img src="../packages/svg/svg/8208.svg" alt="Kommunikationsstörung" width="48" height="48">           | `8208` | `babsKommunikationsstoerung`         | Kommunikationsstörung           | Perturbation de la communication           | Disturbo della comunicazione                |         |        |
 | <img src="../packages/svg/svg/8209.svg" alt="Ausfall Wasserversorgung" width="48" height="48">        | `8209` | `babsAusfallWasserversorgung`        | Ausfall Wasserversorgung        | Interruption de l'approvisionnement en eau | Interruzione dell'approvvigionamento idrico |         |        |
@@ -440,7 +440,6 @@ _Gesellschaftlich bedingte Lagen / Evénements sociaux / Eventi sociali_
 | <img src="../packages/svg/svg/8330.svg" alt="Bedrohung durch Minen" width="48" height="48">                                                                                                                                                                     | `8330` | `babsBedrohungDurchMinen`        | Bedrohung durch Minen        | Menace de mines               | Minaccia delle mine               |         |        |
 | <img src="../packages/svg/svg/8331.svg" alt="Drohung" width="48" height="48">                                                                                                                                                                                   | `8331` | `babsDrohung`                    | Drohung                      | Menaces                       | Minaccia                          |         |        |
 | <img src="../packages/svg/svg/8332.svg" alt="Flüchtlinge" width="48" height="48">                                                                                                                                                                               | `8332` | `babsFluechtlinge`               | Flüchtlinge                  | Réfugiés                      | Rifugiati                         |         |        |
-| <img src="../packages/svg/svg/8333.svg" alt="Flugzeugabsturz" width="48" height="48">                                                                                                                                                                           | `8333` | `babsFlugzeugabsturz`            | Flugzeugabsturz              | accident d'avion              | Incidente aereo                   |         |        |
 
 ---
 
