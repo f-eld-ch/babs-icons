@@ -255,7 +255,6 @@ import { babs8329 } from "./icons/8329.js";
 import { babs8330 } from "./icons/8330.js";
 import { babs8331 } from "./icons/8331.js";
 import { babs8332 } from "./icons/8332.js";
-import { babs8333 } from "./icons/8333.js";
 import { babs9101a } from "./icons/9101a.js";
 import { babs9101b } from "./icons/9101b.js";
 import { babs9101c } from "./icons/9101c.js";
@@ -520,7 +519,6 @@ const all: readonly BabsIconDefinition[] = [
   babs8330,
   babs8331,
   babs8332,
-  babs8333,
   babs9101a,
   babs9101b,
   babs9101c,

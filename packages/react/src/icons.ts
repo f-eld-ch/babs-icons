@@ -254,7 +254,6 @@ export { babs8329 } from "./icons/8329.js";
 export { babs8330 } from "./icons/8330.js";
 export { babs8331 } from "./icons/8331.js";
 export { babs8332 } from "./icons/8332.js";
-export { babs8333 } from "./icons/8333.js";
 export { babs9101a } from "./icons/9101a.js";
 export { babs9101b } from "./icons/9101b.js";
 export { babs9101c } from "./icons/9101c.js";

@@ -232,7 +232,6 @@
     "8330": "babs8330",
     "8331": "babs8331",
     "8332": "babs8332",
-    "8333": "babs8333",
     "9102": "babs9102",
     "9103": "babs9103",
     "9104": "babs9104",
@@ -448,7 +447,7 @@
     "8203": "babsStau",
     "8204": "babsAutounfall",
     "8205": "babsEisenbahnunglueck",
-    "8206": "babsBachAusgetrocknet",
+    "8206": "babsFlugzeugabsturz",
     "8207": "babsEnergieausfall",
     "8208": "babsKommunikationsstoerung",
     "8209": "babsAusfallWasserversorgung",
@@ -497,7 +496,6 @@
     "8330": "babsBedrohungDurchMinen",
     "8331": "babsDrohung",
     "8332": "babsFluechtlinge",
-    "8333": "babsFlugzeugabsturz",
     "9102": "babsSchifffahrtVerbot",
     "9103": "babsUeberflugverbot",
     "9104": "babsNotfalltreffpunkt",
@@ -530,5 +528,7 @@
     "9101c": "babsAutobahnEinspurigGesperrtLinkeSpur",
     "9101d": "babsAutobahnEinspurigGesperrtRechteSpur"
   },
-  "retired": {}
+  "retired": {
+    "8206": ["babsBachAusgetrocknet"]
+  }
 }

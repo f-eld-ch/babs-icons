@@ -6223,29 +6223,6 @@
                 "fr": "Réfugiés",
                 "it": "Rifugiati"
               }
-            },
-            {
-              "files": {
-                "de": {
-                  "lang": "de/8333.svg",
-                  "svg": "svg/8333.svg"
-                },
-                "fr": {
-                  "lang": "fr/8333.svg",
-                  "svg": "svg/8333.svg"
-                },
-                "it": {
-                  "lang": "it/8333.svg",
-                  "svg": "svg/8333.svg"
-                }
-              },
-              "id": "8333",
-              "identical": true,
-              "label": {
-                "de": "Flugzeugabsturz",
-                "fr": "accident d'avion",
-                "it": "Incidente aereo"
-              }
             }
           ]
         }
