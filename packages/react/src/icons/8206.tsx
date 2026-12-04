@@ -5,12 +5,12 @@ export const babs8206: BabsIconDefinition = {
   id: "8206",
   viewBox: "0 0 100 100",
   canonicalLang: "de",
-  labels: { de: "Bach ausgetrocknet", fr: "Ruisseau asséché", it: "Riverse prosciugati" },
+  labels: { de: "Bach ausgetrocknet", fr: "Catastrophe aérienne", it: "Catastrofe aerea" },
   recolorable: false,
   displaySize: 32,
   graphics: {
     "de": { kind: "vector", body: (_ns: (localId: string) => string) => (
-      <><g transform="matrix(1.00784 0 0 1.00559 4.4961 4.6983) scale(.18829)"><path fill="#FF0000" fillRule="evenodd" d="M3 2h474v475H3Zm18.25 18.29V458.7h437.5V20.3Z"/><ellipse cx="0" cy="0" fill="none" stroke="#FF0000" strokeWidth="14" rx="12.8" ry="64.2" transform="rotate(-13 646.006 -355.8237)"/><path fill="none" stroke="#FF0000" strokeWidth="14" d="M106.2 176.8c16.5 70 39.8 148.9 44.7 212.7M97.6 304l-9.2-86 26.9 9.7M125.3 233.5l12.3-29.4 28.3 65.7"/><ellipse cx="0" cy="0" fill="none" stroke="#FF0000" strokeWidth="14" rx="12.6" ry="64.2" transform="rotate(12.8 -427.2861 1755.906)"/><path fill="none" stroke="#FF0000" strokeWidth="14" d="M372.6 182.9c-22.9 50.8-38.5 141.1-40.1 188.4"/><path fill="none" stroke="#FF0000" strokeWidth="14" d="m378.2 323.8-.1-95.6-23.1 22.9M356.4 232.9l-19.6-15.7-28.7 58.2"/><ellipse cx="0" cy="0" fill="none" stroke="#FF0000" strokeWidth="14" rx="19.1" ry="19" transform="rotate(1.8 -11692.5956 6133.8725)"/><ellipse cx="0" cy="0" fill="none" stroke="#FF0000" strokeWidth="14" rx="19.4" ry="18.7" transform="rotate(3.6 -6009.2134 6070.3083)"/><ellipse cx="0" cy="0" fill="none" stroke="#FF0000" strokeWidth="14" rx="16.2" ry="18.4" transform="rotate(-1.2 18849.2392 -14356.796)"/><ellipse cx="0" cy="0" fill="none" stroke="#FF0000" strokeWidth="14" rx="19.9" ry="15.7" transform="translate(114 391.7)"/><ellipse cx="0" cy="0" fill="none" stroke="#FF0000" strokeWidth="14" rx="19.6" ry="15.9" transform="translate(243.7 394.8)"/></g></>
+      <><g transform="translate(11.2708 7.7)scale(.0805) translate(-27 -20) translate(-126.91 -78.03)scale(1.11955) matrix(.5447 0 0 .54617 27 20)" visibility="visible"><path fill="#FF0000" fillRule="evenodd" d="M602.32 3.17 47.27 84.81 59.45 666.7l86.8-1.77-10.6-506.87 479.52-70.8ZM584.5 205.61l791.75-2.2-.22-85.19-791.76 2.21Zm919.13 81.64 394.75-100.44-18.93 488.73 86.57 3.32 23.44-603.12L1482 204.73ZM-5.26 791.7l141.8 529 83.87-21.68-141.8-529Zm75.98 746.49 95.36 309.52 534.53 116.6 18.94-83.2-485.16-105.75-80.7-261.95Zm956.56 277.66 880.13 111.5 81.16-1001.58-86.57-6.86-73.95 912.65-789.5-100.23Z"/><path fill="#FF0000" fillRule="evenodd" d="M413 170 304 366l-76-82-37-25 46 109 5 20-12 39 104 169 131 180 160 187 154 152v52l4 18 26 45 25 22 40 26 43-21 4 54 117 108 36-45 407 314 63 41 66 25 32 1 33-11 15-12 9-26v-30l-11-38-15-36-42-66-62-76-69-68-110-95-382-278-57-44-42-45-97-150-44-80-68-144-88-212-29-60h-16l-10 17-3 45 5 25 137 366-162-152-39-361-77-56Z"/></g></>
     ) }
   },
 };
