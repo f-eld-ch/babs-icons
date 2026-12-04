@@ -10,7 +10,7 @@ export const babs7119: BabsIconDefinition = {
   displaySize: 32,
   graphics: {
     "de": { kind: "vector", body: (_ns: (localId: string) => string) => (
-      <><path fill="none" stroke="#0000FF" strokeMiterlimit="30" strokeWidth="63.9" d="M140.3 96.7 637 258.6l531.9-175.3L637 526Z" transform="translate(5 30.6217) scale(.06823)"/></>
+      <><path fill="none" stroke="#0000FF" strokeMiterlimit="30" strokeWidth="64.2" d="m127.7 92 512.2 166.4L1152.1 92 639.9 524.8Z" transform="translate(5 30.6217) scale(.06823)"/></>
     ) }
   },
 };
